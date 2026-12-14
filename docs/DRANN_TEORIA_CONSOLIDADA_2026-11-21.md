@@ -1023,4 +1023,12 @@ La formulación histórica de Adam y del proximal diagonal asociado se conserva 
 
 **Pospuesto expresamente por el autor: fuera del prototipo actual.** En una versión futura, DRANN se entrenará y se utilizará a través de un programa llamado MORFEO (Morfeo). No implementar MORFEO ni su integración en esta primera versión, ni condicionar el diseño del prototipo a una interfaz futura. Su arquitectura, tecnología, interfaz y mecanismo de integración quedan por definir.
 
+### Ideario futuro — Economía temporal y familiarización con los fenómenos (14-12-2026)
+
+**Pospuesto expresamente por el autor: idea pendiente de formalización, fuera del desarrollo actual.** Investigar si, conforme la DRANN se familiariza con un mismo fenómeno o con fenómenos semejantes, puede alcanzar una configuración cognifenomenológica adecuada mediante un número progresivamente menor de ciclos de interacción neuronal. La inspiración es la menor cantidad de trabajo que podría requerir el procesamiento de fenómenos familiares; no se presupone una equivalencia demostrada con el funcionamiento del cerebro humano.
+
+La economía temporal complementaría la economía espacial y de conectividad perseguida mediante la hibernación, la ablación y el recorte de conexiones. Interesa estudiar tanto la reducción del número de ciclos necesarios conforme avanza el aprendizaje como la posibilidad futura de que distintos fenómenos requieran distintos tiempos de procesamiento en una misma red. La reducción del esfuerzo debe preservar la calidad de la abstracción: la estabilidad de una configuración neuronal no garantiza por sí sola su corrección.
+
+Quedan pendientes la formulación matemática, los criterios de suficiencia del procesamiento, su posible relación con el parámetro T y la verificación experimental. No se aprueba ahora ningún cambio de ecuaciones, criterios de aceptación, hiperparámetros ni código. Continuar con el estudio en curso del aprendizaje y Group Lasso.
+
 **Siguiente paso:** preparar implementación C++ en CPU del núcleo anterior y contrastarlo experimentalmente, empezando por forward y backward verificados antes de evaluar la reorganización por Group Lasso. Revisar primero los detalles operativos pendientes de la sección 29.3 sin tratarlos como decisiones ya aprobadas. Este checkpoint modifica documentación, no código.
